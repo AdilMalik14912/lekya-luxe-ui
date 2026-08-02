@@ -1,0 +1,21 @@
+{
+  "name": "lekya-luxe-ui",
+  "version": "1.0.0",
+  "description": "Modern Luxury Dark Gold Glassmorphic React Component Library & Design System",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node tests/ui.test.js",
+    "start": "node src/index.js"
+  },
+  "keywords": [
+    "react",
+    "ui-library",
+    "glassmorphism",
+    "dark-mode",
+    "luxury-ui",
+    "design-system",
+    "tailwind"
+  ],
+  "author": "Adil Malik <dev.parceluncle@gmail.com>",
+  "license": "MIT"
+}
